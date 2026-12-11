@@ -1,66 +1,16 @@
 {
  "source": "OECD, Global Revenue Statistics — Comparative tax revenues (DF_RSGLOBAL), kategoria 4100",
  "url": "https://data-explorer.oecd.org/",
- "fetched": "2026-11-24",
+ "fetched": "2026-12-11",
  "countries": {
-  "LIE": {
-   "total_gdp": {
-    "value": 0,
-    "year": 2024
-   },
-   "total_tax": {
-    "value": 0,
-    "year": 2024
-   }
-  },
-  "PRT": {
-   "total_tax": {
-    "value": 1.62,
-    "year": 2024
-   },
-   "total_gdp": {
-    "value": 0.57,
-    "year": 2024
-   }
-  },
-  "SVN": {
-   "total_tax": {
-    "value": 1.17,
-    "year": 2024
-   },
-   "total_gdp": {
-    "value": 0.45,
-    "year": 2024
-   }
-  },
-  "SVK": {
-   "total_tax": {
-    "value": 1.36,
-    "year": 2024
-   },
-   "total_gdp": {
-    "value": 0.48,
-    "year": 2024
-   }
-  },
-  "POL": {
-   "total_tax": {
-    "value": 2.82,
-    "year": 2024
-   },
-   "total_gdp": {
-    "value": 1.03,
-    "year": 2024
-   }
-  },
   "BGR": {
-   "total_tax": {
-    "value": 0.68,
-    "year": 2024
-   },
    "total_gdp": {
     "value": 0.21,
-    "year": 2024
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 0.69,
+    "year": 2025
    }
   },
   "MLT": {
@@ -73,24 +23,24 @@
     "year": 2024
    }
   },
-  "GBR": {
+  "TUR": {
    "total_tax": {
-    "value": 8.14,
-    "year": 2024
+    "value": 0.36,
+    "year": 2025
    },
    "total_gdp": {
-    "value": 2.8,
-    "year": 2024
+    "value": 0.09,
+    "year": 2025
    }
   },
   "HRV": {
    "total_tax": {
-    "value": 1.84,
-    "year": 2024
+    "value": 1.88,
+    "year": 2025
    },
    "total_gdp": {
-    "value": 0.71,
-    "year": 2024
+    "value": 0.67,
+    "year": 2025
    }
   },
   "MDA": {
@@ -101,6 +51,16 @@
    "total_gdp": {
     "value": 0.08,
     "year": 2024
+   }
+  },
+  "ESP": {
+   "total_tax": {
+    "value": 2.25,
+    "year": 2025
+   },
+   "total_gdp": {
+    "value": 0.85,
+    "year": 2025
    }
   },
   "UKR": {
@@ -115,232 +75,272 @@
   },
   "SWE": {
    "total_tax": {
-    "value": 1.57,
-    "year": 2024
+    "value": 1.62,
+    "year": 2025
    },
    "total_gdp": {
-    "value": 0.65,
-    "year": 2024
+    "value": 0.66,
+    "year": 2025
    }
   },
   "CHE": {
    "total_tax": {
-    "value": 0.66,
-    "year": 2024
+    "value": 0.67,
+    "year": 2025
    },
    "total_gdp": {
     "value": 0.18,
-    "year": 2024
+    "year": 2025
    }
   },
-  "ESP": {
+  "LIE": {
    "total_tax": {
-    "value": 2.43,
+    "value": 0,
     "year": 2024
    },
    "total_gdp": {
-    "value": 0.89,
+    "value": 0,
     "year": 2024
    }
   },
-  "TUR": {
-   "total_tax": {
-    "value": 0.41,
-    "year": 2024
-   },
+  "GBR": {
    "total_gdp": {
-    "value": 0.1,
-    "year": 2024
+    "value": 2.79,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 8.04,
+    "year": 2025
    }
   },
   "ROU": {
-   "total_tax": {
-    "value": 1.59,
-    "year": 2023
-   },
    "total_gdp": {
-    "value": 0.43,
-    "year": 2023
-   }
-  },
-  "ITA": {
-   "total_gdp": {
-    "value": 1.05,
-    "year": 2024
+    "value": 0.49,
+    "year": 2025
    },
    "total_tax": {
-    "value": 2.46,
-    "year": 2024
-   }
-  },
-  "AUT": {
-   "total_gdp": {
-    "value": 0.19,
-    "year": 2024
-   },
-   "total_tax": {
-    "value": 0.45,
-    "year": 2024
+    "value": 1.72,
+    "year": 2025
    }
   },
   "NLD": {
    "total_gdp": {
-    "value": 0.57,
-    "year": 2024
+    "value": 0.75,
+    "year": 2025
    },
    "total_tax": {
-    "value": 1.48,
-    "year": 2024
+    "value": 1.94,
+    "year": 2025
    }
   },
-  "NOR": {
+  "ITA": {
    "total_gdp": {
-    "value": 0.34,
+    "value": 1.04,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 2.42,
+    "year": 2025
+   }
+  },
+  "GRC": {
+   "total_gdp": {
+    "value": 1.32,
     "year": 2024
    },
    "total_tax": {
-    "value": 0.84,
+    "value": 3.29,
     "year": 2024
    }
   },
   "LUX": {
    "total_gdp": {
     "value": 0.05,
-    "year": 2024
+    "year": 2025
    },
    "total_tax": {
     "value": 0.13,
-    "year": 2024
-   }
-  },
-  "IRL": {
-   "total_gdp": {
-    "value": 0.41,
-    "year": 2024
-   },
-   "total_tax": {
-    "value": 1.9,
-    "year": 2024
+    "year": 2025
    }
   },
   "DNK": {
    "total_gdp": {
-    "value": 0.91,
-    "year": 2024
+    "value": 0.87,
+    "year": 2025
    },
    "total_tax": {
-    "value": 2.02,
-    "year": 2024
+    "value": 2,
+    "year": 2025
    }
   },
-  "GRC": {
+  "IRL": {
    "total_gdp": {
-    "value": 1.4,
-    "year": 2023
+    "value": 0.42,
+    "year": 2025
    },
    "total_tax": {
-    "value": 3.59,
-    "year": 2023
+    "value": 1.9,
+    "year": 2025
    }
   },
-  "CZE": {
+  "PRT": {
    "total_gdp": {
-    "value": 0.29,
-    "year": 2024
+    "value": 0.57,
+    "year": 2025
    },
    "total_tax": {
-    "value": 0.85,
-    "year": 2024
-   }
-  },
-  "HUN": {
-   "total_gdp": {
-    "value": 0.33,
-    "year": 2024
-   },
-   "total_tax": {
-    "value": 0.96,
-    "year": 2024
+    "value": 1.62,
+    "year": 2025
    }
   },
   "ISL": {
    "total_gdp": {
-    "value": 2.01,
-    "year": 2024
+    "value": 2.08,
+    "year": 2025
    },
    "total_tax": {
-    "value": 5.43,
-    "year": 2024
+    "value": 5.7,
+    "year": 2025
+   }
+  },
+  "SVN": {
+   "total_gdp": {
+    "value": 0.44,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 1.14,
+    "year": 2025
+   }
+  },
+  "CZE": {
+   "total_gdp": {
+    "value": 0.28,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 0.81,
+    "year": 2025
+   }
+  },
+  "HUN": {
+   "total_gdp": {
+    "value": 0.31,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 0.89,
+    "year": 2025
    }
   },
   "LVA": {
    "total_gdp": {
-    "value": 0.59,
-    "year": 2024
+    "value": 0.56,
+    "year": 2025
    },
    "total_tax": {
-    "value": 1.68,
-    "year": 2024
+    "value": 1.64,
+    "year": 2025
+   }
+  },
+  "SVK": {
+   "total_gdp": {
+    "value": 0.48,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 1.32,
+    "year": 2025
    }
   },
   "LTU": {
    "total_gdp": {
-    "value": 0.3,
-    "year": 2024
+    "value": 0.29,
+    "year": 2025
    },
    "total_tax": {
-    "value": 0.9,
-    "year": 2024
+    "value": 0.87,
+    "year": 2025
+   }
+  },
+  "POL": {
+   "total_gdp": {
+    "value": 1.03,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 2.81,
+    "year": 2025
    }
   },
   "EST": {
    "total_gdp": {
-    "value": 0.15,
-    "year": 2024
+    "value": 0.19,
+    "year": 2025
    },
    "total_tax": {
-    "value": 0.41,
-    "year": 2024
+    "value": 0.53,
+    "year": 2025
+   }
+  },
+  "NOR": {
+   "total_gdp": {
+    "value": 0.33,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 0.84,
+    "year": 2025
    }
   },
   "FIN": {
    "total_gdp": {
-    "value": 0.81,
-    "year": 2024
+    "value": 0.82,
+    "year": 2025
    },
    "total_tax": {
-    "value": 1.92,
-    "year": 2024
+    "value": 1.93,
+    "year": 2025
+   }
+  },
+  "AUT": {
+   "total_gdp": {
+    "value": 0.19,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 0.44,
+    "year": 2025
    }
   },
   "DEU": {
    "total_gdp": {
-    "value": 0.37,
-    "year": 2024
+    "value": 0.36,
+    "year": 2025
    },
    "total_tax": {
-    "value": 0.98,
-    "year": 2024
-   }
-  },
-  "FRA": {
-   "total_gdp": {
-    "value": 1.95,
-    "year": 2024
-   },
-   "total_tax": {
-    "value": 4.48,
-    "year": 2024
+    "value": 0.92,
+    "year": 2025
    }
   },
   "BEL": {
    "total_gdp": {
-    "value": 1.26,
-    "year": 2024
+    "value": 1.27,
+    "year": 2025
    },
    "total_tax": {
-    "value": 2.96,
-    "year": 2024
+    "value": 3.05,
+    "year": 2025
+   }
+  },
+  "FRA": {
+   "total_gdp": {
+    "value": 1.94,
+    "year": 2025
+   },
+   "total_tax": {
+    "value": 4.38,
+    "year": 2025
    }
   }
  }

@@ -1,6 +1,13 @@
 {
- "pobrano": "2026-11-18T20:30:36.095Z",
+ "pobrano": "2026-12-15T12:00:25.921Z",
  "pozycje": [
+  {
+   "tytul": "Podatek od wartości nieruchomości budzi emocje. Nie wszyscy muszą stracić",
+   "zrodlo": "Interia Biznes",
+   "url": "https://biznes.interia.pl/podcast-gwiazdowski-mowi-interii/video-gwiazdowski-mowi-interii-podatek-katastralny-nie-musi-uderzy,nId,23587962",
+   "data": "2026-12-14T15:00:06.000Z",
+   "akceptacja": true
+  },
   {
    "tytul": "9 tys. zł – taki podatek od nieruchomości zapłacą Polacy którzy zdecydują się na zakup mieszkań lub domów. Im większa wartość nieruchomości, tym wyższa danina",
    "zrodlo": "Forsal.pl",
@@ -474,12 +481,6 @@
    "zrodlo": "Gazeta Prawna",
    "url": "https://www.gazetaprawna.pl/biznes/nieruchomosci/artykuly/10941272,doplaty-do-kredytow-i-podatek-katastralny-oto-co-uwazaja-kandydaci-n.html",
    "data": "2025-05-14T05:05:00.000Z"
-  },
-  {
-   "tytul": "Nowy podatek od nieruchomości: podwyżka mocno uderzy w budżety domowe rodzin",
-   "zrodlo": "Forsal.pl",
-   "url": "https://forsal.pl/finanse/twoje-pieniadze/artykuly/9755518,zamiast-od-metra-kwadratowego-podatek-od-wartosci-mieszkania-lub-domu.html",
-   "data": "2025-05-11T04:09:02.000Z"
   }
  ],
  "sprawdzone": [
@@ -866,6 +867,22 @@
   "https://forsal.pl/swiat/ukraina/artykuly/11347342,hotel-de-jarnac-paryz-skonfiskowany-kostiantyn-zewaho-wniosek-ukraina.html",
   "https://forsal.pl/gospodarka/aktualnosci/artykuly/11347396,nie-trzy-a-cztery-niedziele-handlowe-z-rzedu-w-grudniu-2026-sklepy-apeluja-o-wazna-zmiane-w-przepisach.html",
   "https://www.fakt.pl/temat/'+c.getWhitelistLink()+'",
-  "https://www.fakt.pl/temat/'+(e.clickInstruction||"
+  "https://www.fakt.pl/temat/'+(e.clickInstruction||",
+  "https://www.bankier.pl/oki/kalkulator-inwestycyjny",
+  "https://www.bankier.pl/wiadomosc/odeszly-z-razem-by-poprzec-rzad-teraz-oficjalnie-wchodza-do-nowej-lewicy-9241423.html",
+  "https://www.bankier.pl/wiadomosc/nowy-zwrot-w-sprawie-sadow-krs-wycofuje-kluczowy-wniosek-z-trybunalu-konstytucyjnego-9241715.html",
+  "https://www.bankier.pl/wiadomosc/plotki-o-odwolaniu-wlodzimierza-czarzastego-szef-psl-zabral-glos-9241636.html",
+  "https://www.bankier.pl/wiadomosc/australia-sprzedala-prawie-polowe-rezerw-zlota-bank-centralny-tlumaczy-ruch-9241742.html",
+  "https://www.bankier.pl/wiadomosc/kawalerki-i-duze-mieszkania-mocno-drozeja-ale-najpopularniejsze-lokale-zaskakuja-oto-najnowsze-stawki-z-aktow-notarialnych-9241474.html",
+  "https://forsal.pl/swiat/bezpieczenstwo/artykuly/11417370,sojusznik-zrobil-swoje-takiego-samolotu-ukraina-jeszcze-nie-miala.html",
+  "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11417386,rosja-szykuje-potezna-armie-przy-granicy-polski-zelenski-alarmuje-litwa-odpowiadarosja-szykuje-potezna-armie-przy-granicy-polski-zelenski-alarmuje-litwa-odpowiada.html",
+  "https://forsal.pl/swiat/bezpieczenstwo/artykuly/11417167,kraj-przygotowuje-sie-na-inwazje-usa-rzad-uruchomil-struktury-na-czas-wojny.html",
+  "https://forsal.pl/nieruchomosci/artykuly/11416542,jedyny-wiszacy-blok-w-polsce-11-pieter-zawieszonych-na-12-stalowych-linach-luksus-czasow-prl-czeka-na-remont-zobacz-wizualizacje-zdjecia.html",
+  "https://forsal.pl/gospodarka/aktualnosci/artykuly/11416393,nadchodzi-czarny-styczen-na-stacjach-paliw-lepiej-zatankowac-na-zapas-jeszcze-w-grudniu-czy-poczekac.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11417236,najdluzsza-wies-w-polsce-bije-dwa-rekordy-ciagnie-sie-przez-18-kilometrow-lista.html",
+  "https://forsal.pl/gospodarka/aktualnosci/artykuly/11417131,klienci-sklepow-zabka-i-dino-skarza-sie-na-niejasne-informacje-o-cenach.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11416591,probny-egzamin-osmoklasisty-z-matematyki-grudzien-2026-tu-znajdziesz-arkusze-cke-i-rozwiazania-zadan-przygotowane-przez-nauczyciela.html",
+  "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11417113,samoloty-wojskowe-laduja-w-krolewcu-rosjanie-do-czegos-sie-szykuja.html",
+  "https://forsal.pl/finanse/artykuly/11417280,bez-marii-sklodowskiej-curie-tak-beda-wygladaly-nowe-banknoty-euro-zdjecia.html"
  ]
 }

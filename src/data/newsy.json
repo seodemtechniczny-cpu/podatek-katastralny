@@ -1,6 +1,12 @@
 {
- "pobrano": "2026-12-15T12:00:25.921Z",
+ "pobrano": "2026-12-22T16:45:36.688Z",
  "pozycje": [
+  {
+   "tytul": "Osobiste Konto Inwestycyjne OKI. Według brokera próg opłacalności inwestycji z OKI to 4,5 proc. roczna stopa zwrotu",
+   "zrodlo": "Forsal.pl",
+   "url": "https://forsal.pl/finanse/artykuly/11421641,osobiste-konto-inwestycyjne-oki-wedlug-brokera-prog-oplacalnosci-inwe.html",
+   "data": "2026-12-22T15:11:22.000Z"
+  },
   {
    "tytul": "Podatek od wartości nieruchomości budzi emocje. Nie wszyscy muszą stracić",
    "zrodlo": "Interia Biznes",
@@ -475,12 +481,6 @@
    "zrodlo": "Bankier.pl",
    "url": "https://www.bankier.pl/wiadomosc/Pelczynska-Potrzebny-jest-podatek-katastralny-od-3-mieszkania-Chyba-ze-ktos-ma-dzieci-8941230.html",
    "data": "2025-05-14T10:30:00.000Z"
-  },
-  {
-   "tytul": "Dopłaty do kredytów i podatek katastralny. Oto, co uważają kandydaci na prezydenta [ANKIETA DGP]",
-   "zrodlo": "Gazeta Prawna",
-   "url": "https://www.gazetaprawna.pl/biznes/nieruchomosci/artykuly/10941272,doplaty-do-kredytow-i-podatek-katastralny-oto-co-uwazaja-kandydaci-n.html",
-   "data": "2025-05-14T05:05:00.000Z"
   }
  ],
  "sprawdzone": [
@@ -883,6 +883,21 @@
   "https://forsal.pl/gospodarka/aktualnosci/artykuly/11417131,klienci-sklepow-zabka-i-dino-skarza-sie-na-niejasne-informacje-o-cenach.html",
   "https://forsal.pl/kraj/aktualnosci/artykuly/11416591,probny-egzamin-osmoklasisty-z-matematyki-grudzien-2026-tu-znajdziesz-arkusze-cke-i-rozwiazania-zadan-przygotowane-przez-nauczyciela.html",
   "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11417113,samoloty-wojskowe-laduja-w-krolewcu-rosjanie-do-czegos-sie-szykuja.html",
-  "https://forsal.pl/finanse/artykuly/11417280,bez-marii-sklodowskiej-curie-tak-beda-wygladaly-nowe-banknoty-euro-zdjecia.html"
+  "https://forsal.pl/finanse/artykuly/11417280,bez-marii-sklodowskiej-curie-tak-beda-wygladaly-nowe-banknoty-euro-zdjecia.html",
+  "https://www.bankier.pl/wiadomosc/zarobki-w-mops-siegaja-7700-zl-pracownicy-wyszli-na-ulice-po-braku-porozumienia-9243171.html",
+  "https://www.bankier.pl/wiadomosc/knf-miejcie-w-domu-gotowke-banki-moga-czesciej-wylaczac-uslugi-zeby-latac-luki-9243082.html",
+  "https://www.bankier.pl/wiadomosc/projekt-resetu-tk-w-sejmie-slubowanie-sedziow-mogloby-odbyc-sie-przed-sejmem-9243117.html",
+  "https://www.bankier.pl/wiadomosc/czarna-seria-nbp-trwa-w-najlepsze-na-zysk-w-2026-roku-nie-ma-co-liczyc-9242972.html",
+  "https://www.bankier.pl/wiadomosc/na-kontach-polakow-jest-juz-prawie-60-mld-zl-rzad-planuje-korekty-w-ppk-9243012.html",
+  "https://forsal.pl/finanse/twoje-pieniadze/artykuly/11421501,jakie-swiadczenia-z-zus-przysluguja-po-upadku-na-oblodzonym-chodniku.html",
+  "https://forsal.pl/gospodarka/aktualnosci/artykuly/11414043,koniec-krotkich-dni-i-dlugich-nocy-czas-letni-zostanie-na-stale-i-nie-trzeba-juz-bedzie-przestawiac-zegarkow-z-drugiej-na-trzecia-w-nocy-sejm-senat-i-ke---aktualne-informacje.html",
+  "https://forsal.pl/artykuly/11421489,wesolych-swiat-bozego-narodzenia-zyczy-grupa-infor.html",
+  "https://forsal.pl/gospodarka/demografia/artykuly/11421521,w-polsce-284-proc-tu-niemal-co-drugie-dziecko-rodzi-sie-poza-malzenstwem-na-drugim-koncu-polski-co-siodme.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11421312,dzis-policja-bedzie-wystawiac-mandaty-za-jazde-we-mgle-na-swiatlach-przeciwmgielnych-przepisy-sa-bezwzgledne.html",
+  "https://forsal.pl/biznes/artykuly/11420785,gpt-63-astra-lamie-zabezpieczenia-i-podaje-kod-pin-ogolnodostepny-model-sztucznej-inteligencji.html",
+  "https://forsal.pl/swiat/bezpieczenstwo/artykuly/11421498,dziura-nie-do-zalatania-rosjanie-traca-potezne-bombowce-tu-95.html",
+  "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11421551,maly-lowik-co-wojsko-kupilo-za-40-milionow-i-dlaczego-to-nie-jest-zwy.html",
+  "https://forsal.pl/finanse/artykuly/11421641,osobiste-konto-inwestycyjne-oki-wedlug-brokera-prog-oplacalnosci-inwe.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11421466,rzad-zajmie-sie-projektem-nowelizacji-ustawy-o-pieczy-zastepczej-co-zaklada-nowelizacja.html"
  ]
 }

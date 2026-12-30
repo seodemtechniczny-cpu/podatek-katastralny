@@ -1,6 +1,13 @@
 {
- "pobrano": "2026-12-22T16:45:36.688Z",
+ "pobrano": "2026-12-30T06:24:06.917Z",
  "pozycje": [
+  {
+   "tytul": "Wszystko zmierza do podatku katastralnego. \"Polska bardzo odstaje od Europy Zachodniej\"",
+   "zrodlo": "Business Insider Polska",
+   "url": "https://businessinsider.com.pl/nieruchomosci/jak-bedzie-wygladal-rynek-ruchomosci-za-10-lat-sa-trzy-kluczowe-czynniki/4krm0de",
+   "data": "2026-12-30T05:01:00.000Z",
+   "akceptacja": true
+  },
   {
    "tytul": "Osobiste Konto Inwestycyjne OKI. Według brokera próg opłacalności inwestycji z OKI to 4,5 proc. roczna stopa zwrotu",
    "zrodlo": "Forsal.pl",
@@ -475,12 +482,6 @@
    "zrodlo": "Forsal.pl",
    "url": "https://forsal.pl/nieruchomosci/mieszkania/artykuly/9798580,podatek-katastralny-ministra-funduszy-wskazala-kiedy-powinien-obowia.html",
    "data": "2025-05-14T10:57:56.000Z"
-  },
-  {
-   "tytul": "Pełczyńska: Potrzebny jest podatek katastralny od 3. mieszkania. Chyba, że ktoś ma dzieci",
-   "zrodlo": "Bankier.pl",
-   "url": "https://www.bankier.pl/wiadomosc/Pelczynska-Potrzebny-jest-podatek-katastralny-od-3-mieszkania-Chyba-ze-ktos-ma-dzieci-8941230.html",
-   "data": "2025-05-14T10:30:00.000Z"
   }
  ],
  "sprawdzone": [
@@ -898,6 +899,21 @@
   "https://forsal.pl/swiat/bezpieczenstwo/artykuly/11421498,dziura-nie-do-zalatania-rosjanie-traca-potezne-bombowce-tu-95.html",
   "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11421551,maly-lowik-co-wojsko-kupilo-za-40-milionow-i-dlaczego-to-nie-jest-zwy.html",
   "https://forsal.pl/finanse/artykuly/11421641,osobiste-konto-inwestycyjne-oki-wedlug-brokera-prog-oplacalnosci-inwe.html",
-  "https://forsal.pl/kraj/aktualnosci/artykuly/11421466,rzad-zajmie-sie-projektem-nowelizacji-ustawy-o-pieczy-zastepczej-co-zaklada-nowelizacja.html"
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11421466,rzad-zajmie-sie-projektem-nowelizacji-ustawy-o-pieczy-zastepczej-co-zaklada-nowelizacja.html",
+  "https://www.bankier.pl/wiadomosc/putin-zadzwonil-do-prezydenta-finlandii-po-zestrzeleniu-pocisku-ch-101-9244279.html",
+  "https://www.bankier.pl/wiadomosc/kubanczycy-wyszli-na-ulice-miami-by-swietowac-uderzenie-usa-9244291.html",
+  "https://www.bankier.pl/wiadomosc/dostal-16-tys-zl-choc-nie-pojawial-sie-w-pracy-dawid-k-znalazl-zatrudnienie-w-kolejnym-szpitalu-9244398.html",
+  "https://www.bankier.pl/wiadomosc/bilans-zyskow-i-uprzedzen-177-mld-zl-od-ukraincow-zmienia-nastawienie-polakow-9244323.html",
+  "https://www.bankier.pl/wiadomosc/skandaliczne-nagranie-z-wigilii-firmowej-prokuratura-otrzymala-200-zawiadomien-9244466.html",
+  "https://forsal.pl/finanse/twoje-pieniadze/artykuly/11422373,fajerwerki-uszkodzily-twoj-dach-lub-elewacje-sprawdz-kto-zaplaci-za.html",
+  "https://forsal.pl/lifestyle/edukacja/artykuly/11422361,matura-2027-ten-sam-wynik-moze-dac-rozna-liczbe-punktow-na-studia-zo.html",
+  "https://forsal.pl/gospodarka/demografia/artykuly/11423583,warszawa-w-usa-ma-ponad-16-tys-mieszkancow-krakow-jest-tez-w-australii-a-czestochowa-w-teksasie.html",
+  "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11423473,wojska-nato-poza-polska-rosja-zada-powrotu-do-starych-granic.html",
+  "https://forsal.pl/gospodarka/demografia/artykuly/11422976,460-tys-mieszkancow-21-gmin-i-jezyk-polski-ponad-10-tys-km-od-warszawy.html",
+  "https://forsal.pl/swiat/aktualnosci/artykuly/11423549,europejska-metropolia-traci-mieszkancow-w-ostatnich-dwoch-dekadach-miasto-opuscilo-18-mln-osob.html",
+  "https://forsal.pl/kraj/artykuly/11423058,najwieksza-wies-w-woj-mazowieckim-lezy-tuz-pod-warszawa-i-liczba-mieszkancow-przewyzsza-wiele-miast-gov-gus.html",
+  "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11422776,polska-miala-produkowac-wlasne-czolgi-ukraincy-wrocili-do-poteznego-projektu.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11422643,kompromis-w-sprawie-zniesienia-zmiany-czasu-zegarkow-przestawiac-nie-bedziemy-ale-nie-zostaniemy-ani-przy-czasie-letnim-ani-zimowym-senat-zdecydowal.html",
+  "https://forsal.pl/gospodarka/aktualnosci/artykuly/11423079,jedna-rezygnacja-nie-wystarczy-ponowny-autozapis-zmusi-kilka-milionow-polakow-do-oszczedzania-w-ppk.html"
  ]
 }

@@ -1,6 +1,12 @@
 {
- "pobrano": "2026-12-30T06:24:06.917Z",
+ "pobrano": "2026-12-31T06:19:56.178Z",
  "pozycje": [
+  {
+   "tytul": "Mieszkanie warte milion złotych? Podatek katastralny uderzy we właścicieli",
+   "zrodlo": "Fakt",
+   "url": "https://www.fakt.pl/pieniadze/podatek-katastralny-w-polsce-mfw-wydalo-nowe-zalecenia/6j13s69",
+   "data": "2026-12-31T04:30:00.000Z"
+  },
   {
    "tytul": "Wszystko zmierza do podatku katastralnego. \"Polska bardzo odstaje od Europy Zachodniej\"",
    "zrodlo": "Business Insider Polska",
@@ -476,12 +482,6 @@
    "zrodlo": "Fakt",
    "url": "https://www.fakt.pl/pieniadze/podatek-katastralny-od-trzeciego-mieszkania-dotknie-to-mniej-niz-1-proc-obywateli/yyyc9f8",
    "data": "2025-05-14T18:00:00.000Z"
-  },
-  {
-   "tytul": "Jednak podatek katastralny? Ministra funduszy wskazała, kiedy powinien obowiązywać",
-   "zrodlo": "Forsal.pl",
-   "url": "https://forsal.pl/nieruchomosci/mieszkania/artykuly/9798580,podatek-katastralny-ministra-funduszy-wskazala-kiedy-powinien-obowia.html",
-   "data": "2025-05-14T10:57:56.000Z"
   }
  ],
  "sprawdzone": [
@@ -914,6 +914,19 @@
   "https://forsal.pl/kraj/artykuly/11423058,najwieksza-wies-w-woj-mazowieckim-lezy-tuz-pod-warszawa-i-liczba-mieszkancow-przewyzsza-wiele-miast-gov-gus.html",
   "https://forsal.pl/kraj/bezpieczenstwo/artykuly/11422776,polska-miala-produkowac-wlasne-czolgi-ukraincy-wrocili-do-poteznego-projektu.html",
   "https://forsal.pl/kraj/aktualnosci/artykuly/11422643,kompromis-w-sprawie-zniesienia-zmiany-czasu-zegarkow-przestawiac-nie-bedziemy-ale-nie-zostaniemy-ani-przy-czasie-letnim-ani-zimowym-senat-zdecydowal.html",
-  "https://forsal.pl/gospodarka/aktualnosci/artykuly/11423079,jedna-rezygnacja-nie-wystarczy-ponowny-autozapis-zmusi-kilka-milionow-polakow-do-oszczedzania-w-ppk.html"
+  "https://forsal.pl/gospodarka/aktualnosci/artykuly/11423079,jedna-rezygnacja-nie-wystarczy-ponowny-autozapis-zmusi-kilka-milionow-polakow-do-oszczedzania-w-ppk.html",
+  "https://www.bankier.pl/wiadomosc/100-tys-klientow-bez-dostepu-do-kont-jest-jasny-sygnal-z-knf-9244604.html",
+  "https://www.bankier.pl/wiadomosc/putin-blokuje-udzial-polski-w-rozmowach-tusk-ostrzega-liderow-nato-9244587.html",
+  "https://www.bankier.pl/wiadomosc/polscy-turysci-bez-hoteli-w-egipcie-wakacjepl-zawiesza-sprzedaz-ofert-biura-9244541.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11422370,wyjdziesz-przed-blok-z-szampanem-nawet-za-symboliczny-toast-w-sylwest.html",
+  "https://forsal.pl/gospodarka/aktualnosci/artykuly/11424156,bilety-kolejowe-za-1-zl-miesieczne-za-10-zl-od-1-stycznia-2027-roku.html",
+  "https://forsal.pl/kraj/artykuly/11424069,smieszne-nazwy-miejscowosci-w-polsce-juz-same-drogowskazy-poprawiaja-humor-skad-wziely-sie-te-nazwy-gov-gus-smieszne-nazwy-miejscowosci-w-polsce.html",
+  "https://forsal.pl/gospodarka/demografia/artykuly/11424215,ponad-22-mln-osob-polska-diaspora-wieksza-niz-ludnosc-2-krajow-ue-razem-z-mieszkancami-polski-to-blisko-60-mln.html",
+  "https://forsal.pl/swiat/bezpieczenstwo/artykuly/11423986,amerykanie-szukaja-broni-na-nowe-rosyjskie-drony-placa-setki-tysiecy-dolarow.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11423517,wazna-wiadomosc-dla-osob-ubiegajacych-sie-o-swiadczenie-rehabilitacyjne.html",
+  "https://forsal.pl/kraj/aktualnosci/artykuly/11424089,popularny-nadmorski-kurort-znacznie-sie-powiekszy-zmiany-juz-od-1-stycznia-2027-roku.html",
+  "https://forsal.pl/finanse/twoje-pieniadze/artykuly/11423772,emerytury-wzrosna-juz-w-styczniu-2027-roku-ten-rocznik-dostanie-dodatkowe-pieniadze-bez-wniosku.html",
+  "https://forsal.pl/nieruchomosci/artykuly-infor-pl/11423984,jeden-z-najcenniejszych-zabytkow-lodzi-niszczeje-od-lat-ponad-120-letnia-wille-czeka-wielka-metamorfoza-co-w-niej-powstanie-niesamowite-metamorfozy.html",
+  "https://www.fakt.pl/pieniadze/podatek-katastralny-w-polsce-mfw-wydalo-nowe-zalecenia/6j13s69"
  ]
 }
